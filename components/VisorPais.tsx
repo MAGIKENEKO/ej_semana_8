@@ -15,7 +15,7 @@ export default function VisorPais({ pais }: VisorPaisProps) {
         <Image source={{uri : urlBandera}} style={{ width: 64, height: 48 }}/>
       </View>
       <View style={styles.columna}>
-        <Text style={styles.textoPais}>{pais.nombre ?? pais.country_id}</Text>
+        <Text style={styles.textoPais}>{pais.nombre}</Text>
         <Text style={styles.textoProbabilidad}>Probabilidad: {porcentaje} %</Text>
       </View>
     </View>
